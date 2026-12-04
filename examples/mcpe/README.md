@@ -1,5 +1,5 @@
 # MCPE
 
-This example show how to customize compression method.
+This example shows how to customize the compression method.
 
-This setup is compatible to [Mojang's leveldb](https://github.com/Mojang/leveldb-mcpe).
+This setup is compatible with [Mojang's leveldb](https://github.com/Mojang/leveldb).
