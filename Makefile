@@ -2,7 +2,13 @@
 
 .PHONY: help
 help:
-	@printf '%s\n' 'make clean: remove local build outputs'
+	@printf '%s\n' 'make test: run the test suite' 'make clean: remove local build outputs'
+
+.PHONY: test
+test:
+	cargo test
+	cargo test --no-default-features
+	cargo test --no-default-features --features=async
 
 .PHONY: clean
 clean:
