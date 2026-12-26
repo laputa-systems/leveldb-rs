@@ -8,20 +8,9 @@ workflows:
         - 'dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8'
         - 'laputa-systems/buildlib@v0.16.1'
     '.github/workflows/test.yml':
-        - 'actions-rs/cargo@v1'
-        - 'actions-rs/toolchain@v1'
         - 'actions/checkout@v7.0.1'
+        - 'dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8'
 dependencies:
-    'actions-rs/cargo@v1':
-        ref: 'v1'
-        commit: 'sha1-844f36862e911db73fe0815f00a4a2602c279505'
-        owner_id: 55226457
-        repo_id: 208143758
-    'actions-rs/toolchain@v1':
-        ref: 'v1'
-        commit: 'sha1-16499b5e05bf2e26879000db0c1d13f7e13fa3af'
-        owner_id: 55226457
-        repo_id: 208060770
     'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9':
         ref: 'v6.1.0'
         commit: 'sha1-55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
