@@ -1,14 +1,18 @@
 .DEFAULT_GOAL := help
 
 .PHONY: help
+
+# Builds use Forge when it is on PATH (the buildlib forge tool installs it),
+# and plain cargo otherwise.
+CARGO ?= $(if $(shell command -v forge 2>/dev/null),forge,cargo)
 help:
 	@printf '%s\n' 'make test: run the test suite' 'make clean: remove local build outputs'
 
 .PHONY: test
 test:
-	cargo test
-	cargo test --no-default-features
-	cargo test --no-default-features --features=async
+	$(CARGO) test
+	$(CARGO) test --no-default-features
+	$(CARGO) test --no-default-features --features=async
 
 .PHONY: clean
 clean:
